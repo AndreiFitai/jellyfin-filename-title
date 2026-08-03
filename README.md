@@ -46,7 +46,7 @@ Inception.2010.4K.UHD.BluRay.HEVC.TrueHD.Atmos.mkv       →  Inception 2010
 Go to **Dashboard → Plugins → Repositories** and click `+`. Add this URL:
 
 ```
-https://adielsa.github.io/jellyfin-filename-title/manifest.json
+https://andreifitai.github.io/jellyfin-filename-title/manifest.json
 ```
 
 Save and restart Jellyfin.
